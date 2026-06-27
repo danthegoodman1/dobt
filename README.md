@@ -1,5 +1,7 @@
 # dobt
 
+[docs.rs](https://docs.rs/dobt) | [crates.io](https://crates.io/crates/dobt)
+
 **DB Ops By Tx**: define your database operations on the transaction handle.
 
 `dobt` is for Rust apps that want to support multiple database backends without
