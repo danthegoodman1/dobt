@@ -1,0 +1,21 @@
+[package]
+name = "dobt"
+version = "0.1.0"
+edition = "2024"
+description = "DB Ops By Tx: transaction-handle traits and runtime adapters for multi-backend Rust database code"
+license = "MIT"
+repository = "https://github.com/danthegoodman1/dobt"
+readme = "README.md"
+keywords = ["database", "transaction", "backend", "traits"]
+categories = ["database"]
+
+[workspace]
+members = [".", "dobt-macros"]
+resolver = "3"
+
+[lib]
+name = "dobt"
+
+[dependencies]
+dobt-macros = { version = "0.1.0", path = "dobt-macros" }
+serde = { version = "1.0.228", features = ["derive"] }

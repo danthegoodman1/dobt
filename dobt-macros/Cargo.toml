@@ -1,0 +1,17 @@
+[package]
+name = "dobt-macros"
+version = "0.1.0"
+edition = "2024"
+description = "Proc macros for dobt runtime transaction adapters"
+license = "MIT"
+repository = "https://github.com/danthegoodman1/dobt"
+keywords = ["database", "transaction", "backend", "macros"]
+categories = ["database"]
+
+[lib]
+proc-macro = true
+
+[dependencies]
+proc-macro2 = "1.0.106"
+quote = "1.0.46"
+syn = { version = "2.0.118", features = ["full"] }
